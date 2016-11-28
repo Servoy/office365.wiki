@@ -14,10 +14,17 @@ Welcome to the office365 wiki!
 | getBodyText | loadOptions:Object, onError:Function | String | Returns the body of the document as a text. |
 | getBodyOoxml | onError:Function | String | Returns the body of the document as a Ooxml. |
 | getBodyHtml | onError:Function | String | Returns the body of the document as HTML. |
-| insertTextToBody | text:String, insertLocation:text, onError:Function | Boolean | Inserts text at the given location. |
-| insertOoxmlToBody | ooxmlText:String, insertLocation:text, onError:Function | Boolean | Inserts the ooxml at the given location. |
+| insertTextToBody | text:String, [insertLocation](#insertlocation):String, onError:Function | Boolean | Inserts text at the given location. Default end. |
+| insertHtmlToBody | htmlText:String, [insertLocation](#insertlocation):String, onError:Function | Boolean | Inserts text at the given location. Default end. |
+| insertOoxmlToBody | ooxmlText:String, [insertLocation](#insertlocation):String, onError:Function | Boolean | Inserts the ooxml at the given location. Default end. |
 | insertBindingToBody | text:String, insertLocation:text, onError:Function | String |  |
 | setBindingData| text:String, insertLocation:text, onError:Function | String |  |
 
+### insertLocation
 
+| Value       | Description
+| :---------  | :-------------------------------------------------------------------|
+| End |  |
+| Replace |  |
+| Start |  |
 
