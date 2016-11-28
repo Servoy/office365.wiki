@@ -18,13 +18,18 @@ Welcome to the office365 wiki!
 | insertHtmlToBody | htmlText:String, [insertLocation](#insertlocation):String, onError:Function | Boolean | Inserts text at the given location. Default end. |
 | insertOoxmlToBody | ooxmlText:String, [insertLocation](#insertlocation):String, onError:Function | Boolean | Inserts the ooxml at the given location. Default end. |
 | insertBindingToBody | text:String, insertLocation:text, onError:Function | String |  |
-| setBindingData| text:String, insertLocation:text, onError:Function | String |  |
+| getAllBindings | onError:Function | Object |  |
+| getBinding | id:String, onError:Function | Object |  |
+| goToBinding | id:String, selectBinding:Boolean, onError:Function | Boolean |  |
+| addBindingFromSelection | bindingType:String, id:String ,onError:Function | Boolean |  |
+| setBindingData | text:String, [insertLocation](#insertlocation):String, onError:Function | String |  |
+| addBindingFromPrompt|  |  |  |
 
 ### insertLocation
 
 | Value       | Description
 | :---------  | :-------------------------------------------------------------------|
-| End |  |
-| Replace |  |
-| Start |  |
+| End | Insert at the end. |
+| Replace | Replace the content. |
+| Start | Insert at the beginnint. |
 
