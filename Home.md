@@ -9,12 +9,14 @@ Welcome to the office365 wiki!
 | getDocumentUrl |  | String | Returns the url to the online document. |
 | getSelectedData | onError:Function | String | Returns the selected data. |
 | setSelectedData | text:String, coercionType:String, onError:Function | Boolean | Set data into the current selection. |
-| getText | loadOptions:Object, onError:Function | String | Returns the body of the document as a text. |
-| getOoxml | onError:Function | String | Returns the body of the document as a Ooxml. |
-| getHtml | onError:Function | String | Returns the body of the document as HTML. |
-| insertText | text:String, insertLocation:text, onError:Function | Boolean | Inserts text at the given location. |
-| insertOoxml | ooxmlText:String, insertLocation:text, onError:Function | Boolean | Inserts the ooxml at the given location. |
-| insertBinding | text:String, insertLocation:text, onError:Function | String |  |
+| selectBody | selectionMode:String, onError:Function | Boolean | Set selection in the body. |
+| searchBody | searchText:String, searchOptions:Object, onError:Function | Boolean | Search for text in the body. |
+| getBodyText | loadOptions:Object, onError:Function | String | Returns the body of the document as a text. |
+| getBodyOoxml | onError:Function | String | Returns the body of the document as a Ooxml. |
+| getBodyHtml | onError:Function | String | Returns the body of the document as HTML. |
+| insertTextToBody | text:String, insertLocation:text, onError:Function | Boolean | Inserts text at the given location. |
+| insertOoxmlToBody | ooxmlText:String, insertLocation:text, onError:Function | Boolean | Inserts the ooxml at the given location. |
+| insertBindingToBody | text:String, insertLocation:text, onError:Function | String |  |
 | setBindingData| text:String, insertLocation:text, onError:Function | String |  |
 
 
