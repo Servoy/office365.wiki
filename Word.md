@@ -1,3 +1,5 @@
+The office365Word service enables the [Javascript API for a Word](https://dev.office.com/reference/add-ins/javascript-api-for-office?product=word) Office document.
+
 # Word API
 
 | Method | Params | Return       | Description
