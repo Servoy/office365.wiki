@@ -25,7 +25,7 @@ These are the steps you should follow to run the sample solution as add-in.
 
 You can use the resouces provided to run the sample solution as Add-in and modify them to point at your own NG Servoy Solution.
 
-## Embedding the Servoy solution in an HTML5 iframe
+### Embedding the Servoy solution in the HTML5 iframe
 
 The office.html page available in the from [officeFiles.zip](https://github.com/Servoy/office365/releases/download/v1.0.0-b1/officeFiles.zip) embed the NG Servoy solution.
 
@@ -39,7 +39,7 @@ The Servoy solution to be run in the Add-in is defined in the office.html at
 Change the src location to your own solution location to embed it into the Add-in. Note that solution should be reached over https.
 You should be now able to see your solution loading into the iframe at https://localhost:8443/office/office.html.
 
-## Office manifest.xml
+### Make your own manifest.xml
 
 To use your Web Application. You should create a manifest.xml file which describe your Add-in application, the permissions granted and the URL to reach your Web Application.
 The manifest.xml is defined as below:
