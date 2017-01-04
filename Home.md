@@ -78,4 +78,4 @@ Read more about how to get started with Office Add-in at http://dev.office.com/g
 To test your Add-in using the Offline version of office Microsoft Visual Studio is required.
 
 ## Enable Servoy HTTPS
-Office requires to load the solution over https. The Office Add-in won't work if the solution is not exposed over https; for more details on how to enable https in Servoy see the wiki page Network Related Settings#EnablingHTTPS.
+Office requires to load the solution over https. The Office Add-in won't work if the solution is not exposed over https; for more details on how to enable https in Servoy see the wiki page Network Related Settings [Enabling HTTPS](https://wiki.servoy.com/display/DOCS/Enabling+HTTPS).
