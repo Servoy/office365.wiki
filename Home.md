@@ -17,7 +17,7 @@ To run as a Microsoft Office Add-in the NGClient solution should be embedded int
 These are the steps you should follow to run the sample solution as add-in.
 * Import the sample solution [office365$demo.servoy](https://github.com/Servoy/office365/releases/download/v1.0.0-b1/office365.demo.servoy)
 * Download office365 service
-* Extract [officeFiles.zip](https://github.com/Servoy/office365/releases/download/v1.0.0-b1/officeFiles.zip) into webapps ROOT ..servoy_install_folder\application_server\server\webapps\ROOT.
+* Extract [officeFiles.zip](https://github.com/Servoy/office365/releases/download/v1.0.0-b1/officeFiles.zip) into webapps ROOT (you can find it at SERVOY_INSTALL_FOLDER\application_server\server\webapps\ROOT).
 * [Enable HTTPS](https://wiki.servoy.com/display/DOCS/Enabling+HTTPS) in your Servoy environment at port 8443
 * Insert the Add-in using the manifest-office365.xml from [officeFiles.zip](https://github.com/Servoy/office365/releases/download/v1.0.0-b1/officeFiles.zip)
 
